@@ -37,5 +37,13 @@ public class Customer {
 	private String address;
 	private String gender;
 	private long mob_num;
+	public void setId(int id2) {
+		// TODO Auto-generated method stub
+		
+	}
+	public int getId() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
 	
 }
